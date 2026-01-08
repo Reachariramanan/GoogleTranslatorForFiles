@@ -1,0 +1,22 @@
+{
+  "name": "pdf-translator",
+  "version": "1.0.0",
+  "description": "Translate PDF documents using Google Translate",
+  "main": "translate.js",
+  "type": "module",
+  "scripts": {
+    "start": "node translate.js"
+  },
+  "keywords": [
+    "pdf",
+    "translate",
+    "google-translate"
+  ],
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@vitalets/google-translate-api": "^9.2.0",
+    "pdf-parse": "^1.1.1",
+    "commander": "^11.1.0"
+  }
+}
